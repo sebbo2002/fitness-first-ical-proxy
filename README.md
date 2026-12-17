@@ -1,5 +1,8 @@
 # fitness-first-ical-proxy
 
+> [!WARNING]
+> This project is archived. The fitnessfirst.de course schedule is now protected by Cloudflare, so this proxy can no longer fetch it and is not working anymore.
+
 [![License](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
 
 Small proxy that provides the course schedule from fitnessfirst.de/kurse as an iCal calendar. Using the filters that are also available on the website, the schedule can also be filtered, for example, to deliver only all aqua courses.
